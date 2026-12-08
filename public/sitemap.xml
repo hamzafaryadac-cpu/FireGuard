@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><priority>1.0</priority></url>
+  <url><loc>/about</loc><priority>0.8</priority></url>
+  <url><loc>/services</loc><priority>0.9</priority></url>
+  <url><loc>/services/new-fire-system-installation</loc><priority>0.8</priority></url>
+  <url><loc>/services/existing-system-upgrade</loc><priority>0.8</priority></url>
+  <url><loc>/services/preventive-maintenance-amc</loc><priority>0.8</priority></url>
+  <url><loc>/services/inspection-and-testing</loc><priority>0.8</priority></url>
+  <url><loc>/services/fire-alarm-servicing</loc><priority>0.8</priority></url>
+  <url><loc>/products</loc><priority>0.9</priority></url>
+  <url><loc>/products/abc-dry-powder-extinguisher-6kg</loc><priority>0.8</priority></url>
+  <url><loc>/products/co2-fire-extinguisher-5kg</loc><priority>0.8</priority></url>
+  <url><loc>/products/addressable-fire-alarm-panel-2-loop</loc><priority>0.8</priority></url>
+  <url><loc>/products/upright-pendent-sprinkler-head-68c</loc><priority>0.8</priority></url>
+  <url><loc>/products/swinging-fire-hose-reel-30m</loc><priority>0.8</priority></url>
+  <url><loc>/products/electric-centrifugal-fire-pump-skid</loc><priority>0.8</priority></url>
+  <url><loc>/products/double-outlet-pillar-hydrant</loc><priority>0.8</priority></url>
+  <url><loc>/products/clean-agent-fm200-cylinder-rack</loc><priority>0.8</priority></url>
+  <url><loc>/blogs</loc><priority>0.8</priority></url>
+  <url><loc>/blogs/nfpa-25-sprinkler-inspection-cadence</loc><priority>0.7</priority></url>
+  <url><loc>/blogs/selecting-extinguisher-class-commercial-kitchens</loc><priority>0.7</priority></url>
+  <url><loc>/blogs/addressable-vs-conventional-fire-alarm-panels</loc><priority>0.7</priority></url>
+  <url><loc>/blogs/hydrant-pressure-testing-warehouse-compliance</loc><priority>0.7</priority></url>
+  <url><loc>/contact</loc><priority>0.9</priority></url>
+</urlset>

@@ -1,0 +1,6 @@
+{
+  "name": "Fire Guard — Professional Fire Safety Service",
+  "description": "Certified fire-fighting equipment, fire alarm servicing, sprinkler systems, and site safety consultations from Fire Guard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
