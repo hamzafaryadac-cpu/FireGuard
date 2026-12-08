@@ -253,6 +253,23 @@ export function ServicesPage() {
               </div>
             ))}
           </div>
+          <div className="mt-8 bg-white border border-[#E3E1DC] p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p className="font-display text-2xl text-[#1C1F24]">
+                Need Staff Training on These Systems?
+              </p>
+              <p className="text-sm text-[#5B6470]">
+                Book hands-on extinguisher, alarm panel, pump room, and fire warden evacuation drills at your site.
+              </p>
+            </div>
+            <Link
+              to="/training"
+              className="group inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 bg-[#1C1F24] hover:bg-[#C83E1C] text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
+            >
+              <span>Explore training modules</span>
+              <ArrowRight className="w-4 h-4 stroke-[1.5] transition-transform duration-200 group-hover:translate-x-1" />
+            </Link>
+          </div>
         </div>
       </section>
 

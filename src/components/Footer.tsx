@@ -61,6 +61,11 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link to="/training" className="hover:text-white transition-colors">
+                  Fire Safety Training
+                </Link>
+              </li>
             </ul>
           </div>
 

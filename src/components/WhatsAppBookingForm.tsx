@@ -8,6 +8,7 @@ const SERVICE_OPTIONS = [
   'Preventive Maintenance (AMC)',
   'Inspection & Testing',
   'Fire Alarm Servicing',
+  'Fire Safety Training',
   'Equipment Enquiry',
 ];
 

@@ -12,6 +12,9 @@ import { ServicesPage } from '@/src/pages/ServicesPage';
 import { ServiceDetailPage } from '@/src/pages/ServiceDetailPage';
 import { ProductsPage } from '@/src/pages/ProductsPage';
 import { ProductDetailPage } from '@/src/pages/ProductDetailPage';
+import { ProjectsPage } from '@/src/pages/ProjectsPage';
+import { ProjectDetailPage } from '@/src/pages/ProjectDetailPage';
+import { TrainingPage } from '@/src/pages/TrainingPage';
 import { BlogsPage } from '@/src/pages/BlogsPage';
 import { BlogDetailPage } from '@/src/pages/BlogDetailPage';
 import { ContactPage } from '@/src/pages/ContactPage';
@@ -46,6 +49,9 @@ function AnimatedRoutes() {
           <Route path="/services/:slug" element={<ServiceDetailPage />} />
           <Route path="/products" element={<ProductsPage />} />
           <Route path="/products/:slug" element={<ProductDetailPage />} />
+          <Route path="/projects" element={<ProjectsPage />} />
+          <Route path="/projects/:slug" element={<ProjectDetailPage />} />
+          <Route path="/training" element={<TrainingPage />} />
           <Route path="/blogs" element={<BlogsPage />} />
           <Route path="/blogs/:slug" element={<BlogDetailPage />} />
           <Route path="/contact" element={<ContactPage />} />

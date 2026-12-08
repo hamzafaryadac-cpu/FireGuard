@@ -395,6 +395,13 @@ export function HomePage() {
               <h2 className="font-display text-section text-[#1C1F24]">
                 Recent Commissioning &amp; Retrofit Projects
               </h2>
+              <Link
+                to="/projects"
+                className="group inline-flex items-center gap-2 text-sm font-semibold text-[#1C1F24] hover:text-[#C83E1C] transition-colors mt-2"
+              >
+                <span>View all projects &amp; testimonials</span>
+                <ArrowRight className="w-4 h-4 stroke-[1.5] transition-transform duration-200 group-hover:translate-x-1" />
+              </Link>
             </div>
 
             <div
@@ -426,9 +433,10 @@ export function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {filteredProjects.map((project) => (
-              <article
+              <Link
                 key={project.id}
-                className="group relative border border-[#E3E1DC] bg-white overflow-hidden"
+                to={`/projects/${project.slug}`}
+                className="group relative block border border-[#E3E1DC] bg-white overflow-hidden transition-all duration-200 hover:-translate-y-1 hover:shadow-md"
               >
                 <div className="aspect-[4/3] overflow-hidden relative">
                   <SiteImage
@@ -453,9 +461,11 @@ export function HomePage() {
                   <p className="text-xs text-[#5B6470] mb-1">
                     {project.sector} <span aria-hidden="true">·</span> {project.location}
                   </p>
-                  <h3 className="font-display text-xl text-[#1C1F24]">{project.title}</h3>
+                  <h3 className="font-display text-xl text-[#1C1F24] group-hover:text-[#C83E1C] transition-colors">
+                    {project.title}
+                  </h3>
                 </div>
-              </article>
+              </Link>
             ))}
           </div>
         </div>
